@@ -23,6 +23,9 @@ jobs:
           java-version: '21'
 
       - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+
 
       # 仓库把 daemon JVM 写死成 JetBrains 21，删掉后直接用 runner 的 Temurin 21
       - name: Use runner JDK
