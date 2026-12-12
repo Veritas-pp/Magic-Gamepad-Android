@@ -10,7 +10,7 @@ android {
     defaultConfig {
         applicationId = "com.technosaurus.MagicGamepad"
         minSdk = 23
-        targetSdk = 37
+        targetSdk = 36
         versionCode = 25
         versionName = "4.5"
 
